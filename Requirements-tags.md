@@ -20,7 +20,7 @@ The tags:
 -minMood
 -maxMood
 
-Each of those XML tags can be filled up with content that tells the mod about this dream. For example <requiredSocial><li>married</li></requiredSocial> will cause the dream to be available only to married pawns (whereas conflictingSocial would do the opposite).
+Each of those XML tags can be filled up with content that tells the mod about this dream. For example \<requiredSocial>\<li>married\</li>\</requiredSocial> will cause the dream to be available only to married pawns (whereas conflictingSocial would do the opposite).
 
 The arguments for each of tags are:
 
