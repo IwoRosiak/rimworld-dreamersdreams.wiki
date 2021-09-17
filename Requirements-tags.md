@@ -144,7 +144,7 @@ This dream will be only triggered by pawn that is stressed or worse. If mood tag
 
 # Thoughts
 
-This check for thoughts.
+This checks for thoughts.
 
 **Available tags:**
 * `<requiredThoughts>`
