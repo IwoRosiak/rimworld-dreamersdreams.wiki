@@ -1,4 +1,18 @@
-There are few tags you can put in DreamDef to customise it. 
+# Dream requirements
+All dreams created in defs can be filled up with specific requirements. This system is constantly being expanded. This guide will explain to you how to insert requirement tag and provide list with possible arguments for those tags.
+
+# How to add a tag?
+Let's take one of my favourite dreams in the mod as an example.
+`  `
+  `<DreamersDream.DreamDef ParentName="FrighteningDream">`
+    `<defName>DwarfAmbushDream</defName>`
+    `<nullifyingTraits>`
+      `<li>Bloodlust</li>`
+      `<li>Psychopath</li>`
+    `</nullifyingTraits>`
+    `<label>Dreamt about little dwarf</label>`
+    `<description>I dreamt I walked around the forest with my friend and a little dwarf ambushed us and stabbed them with a tiny knife!</description>`
+  `</DreamersDream.DreamDef>`
 
 The tags:
 -requiredBackstory
