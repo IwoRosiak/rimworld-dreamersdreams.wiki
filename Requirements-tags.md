@@ -69,6 +69,60 @@ Anything related to pawns physical body.
 * starving - _remember, starving happens when pawn has 0% hunger_
 * ***disabled*** - _is missing leg or arm_
 
+# Standing
+
+Overall position of the pawn such as royal titles and status in the colony.
+
+**Available tags:**
+* `<requiredStanding>`
+* `<conflictingStanding>`
+* `<requiredOneOfStanding>`
+
+**Available arguments:**
+* prisoner
+* colonist
+* **guest**
+* slave - _be careful when using it! Make sure to include Ideology tag!_
+
+# Backstory
+
+This checks backstory of the pawn for spawnCategories.
+
+**Available tags:**
+* `<requiredBackstory>`
+* `<conflictingBackstory>`
+* `<requiredOneOfBackstory>`
+
+**Available arguments:**
+* pirate
+* imperialCommon
+* outlander
+* offworld
+* tribal
+
+WARNING: ***This requirement will be completely overhauled in the future. Using will carry risk of causing errors when loading defs after it is updated.***
+
+# Mood
+
+This requirement works differently from others. Using its tags you can declare a range that colonist mood can be in to trigger the dream.
+
+**Available tags:**
+* `<minMood>`
+* `<maxMood>`
+
+**Available arguments:**
+* none - _the default, never use unless you are overriding parent dream_
+* happy
+* content
+* neutral
+* stressed
+* onEdge
+* aboutToBreak
+
+**Example use:**
+
+
+
 The tags:
 -requiredBackstory
 -requiredOneOfBackstory
@@ -82,8 +136,7 @@ The tags:
 -requiredOneOfHealth
 -conflictingHealth
 
--minMood
--maxMood
+
 
 Each of those XML tags can be filled up with content that tells the mod about this dream. For example \<requiredSocial>\<li>married\</li>\</requiredSocial> will cause the dream to be available only to married pawns (whereas conflictingSocial would do the opposite).
 
