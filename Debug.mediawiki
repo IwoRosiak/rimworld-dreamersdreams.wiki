@@ -1,5 +1,6 @@
 Can use debug tag and dream for testing purposes. A debug option that displays further information about dreams is in progress.
 
+```
 <DreamersDream.DreamDef ParentName="BaseDream">
 <defName>DebugDream</defName>
 <description><![CDATA[Entering <color=#32993d>dreamworld</color>...]]></description>
@@ -16,3 +17,4 @@ Can use debug tag and dream for testing purposes. A debug option that displays f
 <moodOffset>-5</moodOffset>
 <chance>99999</chance>
 </DreamersDream.DreamTagDef>
+```
