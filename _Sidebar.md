@@ -4,7 +4,8 @@
 
 **For dream weavers**
 
-* [Create your own dreams](https://github.com/QarsoonMeel/DreamersDreams/wiki/Creating-your-own-dreams)
+* [How to create a dream (WIP)](https://github.com/QarsoonMeel/DreamersDreams/wiki/Creating-your-own-dreams)
+* [How to add requirements to dreams (WIP)](https://github.com/QarsoonMeel/DreamersDreams/wiki/Requirements-tags)
 
 **For dreamworld gods**
 
