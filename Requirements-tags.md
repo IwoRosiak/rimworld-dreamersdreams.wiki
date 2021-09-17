@@ -1,4 +1,3 @@
-# Dream requirements
 All dreams created in defs can be filled up with specific requirements. This system is constantly being expanded. This guide will explain to you how to insert requirement tag and provide list with possible arguments for those tags.
 
 # How to add a tag?
