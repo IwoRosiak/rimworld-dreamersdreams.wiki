@@ -119,66 +119,37 @@ This requirement works differently from others. Using its tags you can declare a
 * onEdge
 * aboutToBreak
 
-**Example use:**
+<details>
+  <summary>Example use:</summary>
+  
+```
+<DreamersDream.DreamDef ParentName="FrighteningDream">
+  <defName>DwarfAmbushDream</defName>
+  <label>Dreamt about little dwarf</label>
+  <description>I dreamt I walked around the forest with my friend and a little dwarf ambushed us and stabbed them with a tiny knife!</description>
+  <maxMood>stressed</maxMood>
+</DreamersDream.DreamDef>
+```
+This dream will be only triggered by pawn that is stressed or worse. If mood tag is not included it will default to lowest/highest mood possible for that pawn. This means that we don't need to include `<minMood>` tag. We could include it though if we want particular dream to trigger only when pawn is in specific mood:
+```
+<DreamersDream.DreamDef ParentName="FrighteningDream">
+  <defName>DwarfAmbushDream</defName>
+  <label>Dreamt about little dwarf</label>
+  <description>I dreamt I walked around the forest with my friend and a little dwarf ambushed us and stabbed them with a tiny knife!</description>
+  <minMood>stressed</minMood>
+  <maxMood>stressed</maxMood>
+</DreamersDream.DreamDef>
+```
+</details>
 
+# Thoughts
 
+This check for thoughts.
 
-The tags:
--requiredBackstory
--requiredOneOfBackstory
--conflictingBackstory
+**Available tags:**
+* `<requiredThoughts>`
+* `<conflictingThoughts>`
+* `<requiredOneOfThoughts>`
 
--requiredStanding
--requiredOneOfStanding
--conflictingStanding
-
--requiredHealth
--requiredOneOfHealth
--conflictingHealth
-
-
-
-Each of those XML tags can be filled up with content that tells the mod about this dream. For example \<requiredSocial>\<li>married\</li>\</requiredSocial> will cause the dream to be available only to married pawns (whereas conflictingSocial would do the opposite).
-
-The arguments for each of tags are:
-
-StandingStatus
-* prisoner,
-* colonist,
-* guest,
-* slave
-    
-HealthStatus
-* wounded,
-* healthy,
-* ill,
-* hungry,
-* fed,
-* starving
-
-SocialStatus
-* married,
-* bonded,
-* befriended,
-* killer,
-* guilty,
-* hasEx,
-* lonely
-
-MoodStatus
-* none (default),
-* happy,
-* content,
-* neutral,
-* stressed,
-* onEdge,
-* aboutToBreak
-
-BackstoryCategory
-* pirate,
-* imperialCommon,
-* outlander,
-* offworld,
-* tribal
-    
-
+**Available arguments:**
+All thoughts available in defs. Use defName of the thought you want to make check for. Since there are a lot of them I won't include the list as these can be easily found in RimWorld files.
