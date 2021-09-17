@@ -1,6 +1,6 @@
 **For dreamers**
 
-* [Home](https://github.com/QarsoonMeel/DreamersDreams/wiki/Welcome-to-Dreamer's-Dreams!)
+* [Home](https://github.com/QarsoonMeel/DreamersDreams/wiki/We)
 
 **For dream weavers**
 
