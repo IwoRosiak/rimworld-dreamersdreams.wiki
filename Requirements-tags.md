@@ -3,7 +3,8 @@ All dreams created in defs can be filled up with specific requirements. This sys
 
 # How to add a tag?
 Let's take one of my favourite dreams in the mod as an example.
-  `<DreamersDream.DreamDef ParentName="FrighteningDream">
+'''
+  <DreamersDream.DreamDef ParentName="FrighteningDream">
     <defName>DwarfAmbushDream</defName>
     <nullifyingTraits>
       <li>Bloodlust</li>
@@ -11,7 +12,8 @@ Let's take one of my favourite dreams in the mod as an example.
     </nullifyingTraits>
     <label>Dreamt about little dwarf</label>
     <description>I dreamt I walked around the forest with my friend and a little dwarf ambushed us and stabbed them with a tiny knife!</description>
-  </DreamersDream.DreamDef>`
+  </DreamersDream.DreamDef>
+'''
 
 The tags:
 -requiredBackstory
