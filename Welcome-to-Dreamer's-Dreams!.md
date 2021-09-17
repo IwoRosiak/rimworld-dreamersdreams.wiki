@@ -4,7 +4,7 @@ Dreamer's Dreams (DD) is a mod for RimWorld. It introduces dreams into the game'
 
 **Features**
 
-* **Grumpy colonist? Maybe he just had a bad dream? ** - When pawn goes to sleep, it can dream as long as it doesn't have a dream moodlet already. If conditions for dreaming are fulfilled, then random dream is applied. Dreams influence pawn's mood but that's not all... 
+* **Grumpy colonist? Maybe he just had a bad dream?** - When pawn goes to sleep, it can dream as long as it doesn't have a dream moodlet already. If conditions for dreaming are fulfilled, then random dream is applied. Dreams influence pawn's mood but that's not all... 
 
 * **Epic tales told through colonists thoughts** - Each dream has a unique story to tell! Some are generic, but every one of us dreams about silly generic stuff everyday. But once per a while you have that dream that you, um, you had, your, you- you could, you’ll do, you- you wants, you, you could do so, you- you’ll do, you could- you, you want, you want them to do you so much you could do anything? Well, your colonists can have those dreams too.  
 
