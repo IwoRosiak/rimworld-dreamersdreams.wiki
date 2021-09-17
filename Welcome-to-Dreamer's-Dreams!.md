@@ -4,9 +4,13 @@ Dreamer's Dreams (DD) is a mod for RimWorld. It introduces dreams into the game'
 
 **Features**
 
-When pawn goes to sleep, it can dream as long as it doesn't have a dream moodlet already. If conditions for dreaming are fulfilled, then random dream is applied. Dreams influence pawn's mood but that's not all... 
+* **Grumpy colonist? Maybe he just had a bad dream? ** - When pawn goes to sleep, it can dream as long as it doesn't have a dream moodlet already. If conditions for dreaming are fulfilled, then random dream is applied. Dreams influence pawn's mood but that's not all... 
 
-Each dream has a unique story to tell! Some are generic, but every one of us dreams about silly generic stuff everyday. The rarer the dream, the more detailed and thrilling story it delivers... 
+* **Epic tales told through colonists thoughts** - Each dream has a unique story to tell! Some are generic, but every one of us dreams about silly generic stuff everyday. But once per a while you have that dream that you, um, you had, your, you- you could, you’ll do, you- you wants, you, you could do so, you- you’ll do, you could- you, you want, you want them to do you so much you could do anything? Well, your colonists can have those dreams too.  
 
-Pawn can sleepwalk and chance for this is based on its personality. For starters, pawn needs to be a sleepwalker. Without that pawn will experience sleepwalking. Sleepwalking can be quite harmful to the pawn, as it could potentially wander into a danger, but it also has potential to harm your other colonists. Type of sleepwalking is based on pawns personality, leading to situations like bloodlust sleepwalker murdering his wife or favourite pet while asleep... or eating all chocolate...
+* **Hand and mind crafted** - Every story is curated by our amazing editor @statecouncil! 
+
+* **Oh, no! My cannibal pawn is dreaming about eating Jessica again!** - Our mod chooses only the most appropriate dreams for pawns. You won't have nudist dreaming of embarrassment of nudity... this pawn will enjoy those dreams instead!  
+
+* **Unconscious midnight snacks** - Certain pawns can sleepwalk. Sleepwalking can be quite harmful to the pawn, as it could potentially wander into a danger, but it also has potential to harm your other colonists. Type of sleepwalking is based on pawns personality, leading to situations like bloodlust sleepwalker murdering his wife or favourite pet while asleep... or eating all chocolate...
 
