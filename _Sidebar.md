@@ -6,5 +6,6 @@
 
 * [How to create a dream (WIP)](https://github.com/QarsoonMeel/DreamersDreams/wiki/Creating-your-own-dreams)
 * [How to add requirements to dreams (WIP)](https://github.com/QarsoonMeel/DreamersDreams/wiki/Requirements-tags)
+* [How to debug your dream (WIP)](https://github.com/QarsoonMeel/DreamersDreams/wiki/Debug)
 
 **For dreamworld gods**
