@@ -25,7 +25,12 @@ This will make sure that pawns with no friends will not experience this dream. B
 
 In general, there are three types of tags: required, conflicting and requiredOneOf. The "reguiredOneOf" tag will allow the dream if only one of the arguments is passes the check (you can read it as ARGUMENT1 OR ARGUMENT2).
 
+NOTE: ***Bolded and italicized*** arguments are subject to change, so be prepared to replace them with new versions (use only if no alternatives are available). **Bolded** arguments are not fully implemented and are placeholders, but won't cause any errors if used. You can use them and they will start working when they receive implementation.
+
+
 # Mind states
+
+Anything related to pawn's mind. 
 
 **Available tags:**
 * `<requiredMindStates>`
@@ -33,14 +38,36 @@ In general, there are three types of tags: required, conflicting and requiredOne
 * `<requiredOneOfMindStates>`
 
 **Available arguments:**
-* married
-* bonded
+* **married**
+* **bonded**
 * hasFriend
 * killer - _killed a humanoid pawn at some point (doesn't consider backstory)_
 * guilty
-* hasEx - _if you want to check if pawn was recently divorced use thought tags_
+* **hasEx** - _if you want to check if pawn was recently divorced use thought tags_
 * aloneMap - _pawn is alone on the whole map_
 * aloneWorld - _pawn is the only pawn in the faction/colony_
+
+# Body states
+
+Anything related to pawns physical body.
+
+**Available tags:**
+* `<requiredBodyStates>`
+* `<conflictingBodyStates>`
+* `<requiredOneOfBodyStates>`
+
+**Available arguments:**
+* young - _is pawn younger than 30_
+* old - _is pawn older than 55 (I'm sorry if I offended someone with this :) )_
+* male
+* female
+* wounded - _even smallest wound counts!_
+* healthy - _no wounds and no illnesses_
+* ill - _any hediff that causes "I'm ill" thought_
+* hungry
+* fed - _the opposite of hungry_
+* starving - _remember, starving happens when pawn has 0% hunger_
+* ***disabled*** - _is missing leg or arm_
 
 The tags:
 -requiredBackstory
@@ -54,10 +81,6 @@ The tags:
 -requiredHealth
 -requiredOneOfHealth
 -conflictingHealth
-
--requiredSocial
--requiredOneOfSocial
--conflictingSocial
 
 -minMood
 -maxMood
