@@ -67,6 +67,7 @@ Anything related to pawns physical body.
 * fed - _the opposite of hungry_
 * starving - _remember, starving happens when pawn has 0% hunger_
 * ***disabled*** - _is missing leg or arm_
+* travelling - _is a caravan member?_
 
 # Standing
 
