@@ -1,4 +1,4 @@
-**What is Dreamer's Dreams?**
+### **What is Dreamer's Dreams?**
 
 Dreamer's Dreams (DD) is a mod for RimWorld. It introduces dreams into the game's world which contribute to even more chaos, risks and instability. 
 
