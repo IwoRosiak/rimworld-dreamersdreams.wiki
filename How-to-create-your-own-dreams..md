@@ -13,7 +13,7 @@ This is basic structure of a dream in DD:
     <tags>
       <li>PleasantDream</li> //tags is our way of declaring the chances and impact of the dream. There are several categories available which will be listed at the end.  
     </tags>
-  </DreamersDream.DreamDef>`
+  </DreamersDream.DreamDef>
 ``` 
 ``` 
   <DreamersDream.DreamDef Name="BaseDream" Abstract="True">
