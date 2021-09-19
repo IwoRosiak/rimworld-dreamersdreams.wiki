@@ -1,5 +1,5 @@
 ## What is a dream?
-On the technical side, a dream is a thought or memory that occurs to a pawn while asleep. Thoughts are usually worded in the first person. Currently, we differentiate between six different basic dream qualities:
+On the technical side, a dream is a thought or memory that occurs to a pawn while asleep. Thoughts are usually worded in the first person. Currently, we differentiate between six different basic dream intensities, divided into eleven qualities:
 * Neutral
 * Pleasant/Unpleasant
 * Exciting/Disturbing
