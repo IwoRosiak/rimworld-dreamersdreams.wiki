@@ -13,8 +13,8 @@ Certain "special" qualities are currently work in progress. More information soo
 Anywhere! You don't actually have to dream about something to submit it. Think of a dream as a piece of microfiction: It should tell a tiny story, or at least allow the reader a glimpse into the pawn's dreaming subconscious. It can be about a specific topic or an amalgamation of different things. The only limitation is that it should be imaginable in the RimWorld universe: This means there should not be any bare references to specific locations or people on real-life Earth. This doesn't mean we won't allow _any_ interesting references, but they should be subtle and make sense in-universe. Feel free to refer to [official RimWorld Lore](https://rimworldwiki.com/wiki/Lore) for more information.
 
 ## How do I submit a dream?
-* **[GitHub Issue Tracker](https://github.com/QarsoonMeel/DreamersDreams/issues/new/choose)**
-* **[Steam Workshop Forum](https://steamcommunity.com/workshop/filedetails/discussion/2514986353/5691968038972092744/)**
+* **[GitHub Issue Tracker](https://github.com/QarsoonMeel/DreamersDreams/issues/new/choose)** (requires GitHub account)
+* **[Steam Workshop Forum](https://steamcommunity.com/workshop/filedetails/discussion/2514986353/5691968038972092744/)** (requires Steam account)
 * **Google Forms (WIP)**
 * **Dream at us really hard** (no guarantee we will credit you if you choose this option)
 
