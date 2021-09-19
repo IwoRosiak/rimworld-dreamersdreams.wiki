@@ -20,7 +20,7 @@ Anywhere! You don't actually have to dream about something to submit it. Think o
 
 If possible, please supply the following information with your idea:
 * **Dream quality**: If you're not sure about this one, no problem! We will figure it out for you.
-* **Dream title**: The part that says _Dreamt about X_ in the pawn's Needs tab.
+* **Dream title**: The part that says _Dreamt about X_ in the pawn's Needs tab. Shouldn't be too specific.
 * **Requirements**: Under which circumstances the dream should or should not appear. For example, it is unlikely that Tribal pawns dream of far-away Glitterworlds - on the other hand, they might have an especially strong connection to nature and their own planet. Refer to [Requirement Tags](https://github.com/QarsoonMeel/DreamersDreams/wiki/Requirements-tags) for a list of all currently available ways of controlling dream appearance. If your dream doesn't work with the currently implemented mechanics, no worries! We will try to accommodate your idea.
 
 Thank you so much for supporting our project! We will see you in your dreams.
