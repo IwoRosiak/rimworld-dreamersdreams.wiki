@@ -1,7 +1,5 @@
-**For Dreamers**
-
 * [Welcome to Dreamer's Dreams!](https://github.com/QarsoonMeel/DreamersDreams/wiki/Welcome-to-Dreamer's-Dreams!)
-* [How to submit dream to DD.](https://github.com/QarsoonMeel/DreamersDreams/wiki/Creating-your-own-dreams)
+* [How to submit dream to DD](https://github.com/QarsoonMeel/DreamersDreams/wiki/Creating-your-own-dreams)
 
 **How-to Guides**
 
